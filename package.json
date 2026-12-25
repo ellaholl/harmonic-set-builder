@@ -1,0 +1,32 @@
+{
+  "name": "harmonic-set-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orders a DJ crate into a harmonically mixed set using the Camelot wheel, from rekordbox, Traktor or CSV exports",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite web",
+    "build": "vite build web",
+    "preview": "vite preview web",
+    "typecheck": "tsc --noEmit && tsc -p web --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "~6.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DJ_PLAYLISTS Version="1.0.0">
+  <PRODUCT Name="rekordbox" Version="7.0.0" Company="AlphaTheta"/>
+  <COLLECTION Entries="4">
+    <TRACK TrackID="11" Name="Low Tide Lanterns" Artist="Marisol Vega" TotalTime="312" AverageBpm="118.00" Tonality="Am" Location="file://localhost/Users/dj/Music/Low%20Tide%20Lanterns.mp3"/>
+    <TRACK TrackID="12" Name="Glass Elevator" Artist="Northbound Choir" TotalTime="298" AverageBpm="120.00" Tonality="9A" Location="file://localhost/Users/dj/Music/Glass%20Elevator.mp3"/>
+    <TRACK TrackID="13" Name="Velvet Static" Artist="Kito &amp; Rhee" TotalTime="330" AverageBpm="122.00" Tonality="G" Location="file://localhost/Users/dj/Music/Velvet%20Static.mp3"/>
+    <TRACK TrackID="14" Name="No Key Yet" Artist="Unanalyzed" TotalTime="200" AverageBpm="124.00" Tonality="" Location="file://localhost/Users/dj/Music/x.mp3"/>
+  </COLLECTION>
+  <PLAYLISTS><NODE Type="0" Name="ROOT" Count="0"/></PLAYLISTS>
+</DJ_PLAYLISTS>

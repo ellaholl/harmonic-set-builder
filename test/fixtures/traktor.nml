@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<NML VERSION="19"><HEAD COMPANY="www.native-instruments.com" PROGRAM="Traktor"></HEAD>
+<COLLECTION ENTRIES="3">
+<ENTRY TITLE="Copper Wire" ARTIST="The Tidal Room"><LOCATION DIR="/:Users/:dj/:Music/:" FILE="Copper Wire.mp3" VOLUME="Macintosh HD"></LOCATION><INFO KEY="6m" PLAYTIME="301"></INFO><TEMPO BPM="126.000000" BPM_QUALITY="100.000000"></TEMPO><MUSICAL_KEY VALUE="20"></MUSICAL_KEY></ENTRY>
+<ENTRY TITLE="Rooftop Signal" ARTIST="Dusk Assembly"><LOCATION DIR="/:Users/:dj/:Music/:" FILE="Rooftop Signal.mp3" VOLUME="Macintosh HD"></LOCATION><INFO PLAYTIME="280"></INFO><TEMPO BPM="127.000000"></TEMPO><MUSICAL_KEY VALUE="15"></MUSICAL_KEY></ENTRY>
+<ENTRY TITLE="Mystery Edit" ARTIST="Nobody"><INFO PLAYTIME="200"></INFO></ENTRY>
+</COLLECTION></NML>
