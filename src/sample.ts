@@ -1,40 +1,39 @@
-// A made-up crate for the demo. Titles and artists are invented; BPM, key and energy are
-// spread out the way a real house and disco crate would be, so the planner has work to do.
+// The demo crate: well-known pop and dance hits. Only titles, artists, key, BPM and
+// length are listed; no audio. Key and BPM were checked against public DJ databases
+// (Beatport, Tunebat and karaoke-version.com's original-key listings) in December 2026.
+// Where sources disagreed, the DJ-store value was used. Songs whose key couldn't be
+// confirmed were left out. Energy ratings aren't included because they vary by tool.
 
 import { parseKey } from './keys.ts';
 import type { Track } from './types.ts';
 
+// [title, artist, BPM, key, length in seconds]
 const rows: [string, string, number, string, number][] = [
-  ['Low Tide Lanterns', 'Marisol Vega', 118, '8A', 4],
-  ['Glass Elevator', 'Northbound Choir', 120, '9A', 5],
-  ['Velvet Static', 'Kito & Rhee', 122, '9B', 6],
-  ['Paper Satellites', 'Juno Park', 121, '10A', 5],
-  ['Midnight Errand', 'Coastal Static', 124, '11A', 6],
-  ['Sunday Arcade', 'Lumen District', 123, '8B', 5],
-  ['Hollow Bells', 'Ines Okafor', 125, '12A', 7],
-  ['Copper Wire', 'The Tidal Room', 126, '1A', 7],
-  ['Orchid Hours', 'Faye Laurent', 119, '7A', 4],
-  ['Rooftop Signal', 'Dusk Assembly', 127, '2A', 8],
-  ['Slow Burn Disco', 'Ottilie', 116, '6A', 3],
-  ['Neon Laundromat', 'Hal & the Forecast', 124, '11B', 6],
-  ['Second Wind', 'Mira Castellanos', 128, '3A', 8],
-  ['Blue Hour Taxi', 'Arlo Quinn', 122, '10B', 6],
-  ['Pressure Garden', 'Sable Tone', 128, '2B', 9],
-  ['Lighthouse Keeper', 'Wren Abara', 120, '8A', 5],
-  ['Afterglow Protocol', 'Static Mariner', 126, '12B', 7],
-  ['Fog Machine Gospel', 'Delphine Rao', 64, '4A', 8],
-  ['Champagne Fire Drill', 'Bellhop', 125, '1B', 7],
-  ['Warm Concrete', 'Teodor Lind', 117, '5A', 3],
-  ['Satellite Heart', 'Kiri Mendes', 124, '6B', 6],
-  ['Last Train Home', 'Polly Aster', 118, '7B', 4],
+  ["Don't Start Now", 'Dua Lipa', 124, 'Bm', 183],
+  ['One Kiss', 'Calvin Harris & Dua Lipa', 124, 'Am', 214],
+  ['Flowers', 'Miley Cyrus', 118, 'Am', 195],
+  ["I'm Good (Blue)", 'David Guetta & Bebe Rexha', 128, 'Gm', 175],
+  ['Get Lucky', 'Daft Punk feat. Pharrell Williams & Nile Rodgers', 116, 'F#m', 248],
+  ['Levels', 'Avicii', 126, 'C#m', 199],
+  ['Houdini', 'Dua Lipa', 117, 'Dm', 186],
+  ['Dance the Night', 'Dua Lipa', 110, 'Bm', 177],
+  ['Padam Padam', 'Kylie Minogue', 128, 'C', 166],
+  ['Murder on the Dancefloor', 'Sophie Ellis-Bextor', 117, 'E', 232],
+  ['Rain On Me', 'Lady Gaga & Ariana Grande', 123, 'C#m', 182],
+  ['Summer', 'Calvin Harris', 128, 'G', 224],
+  ['Break My Soul', 'Beyoncé', 115, 'G#m', 278],
+  ['Titanium', 'David Guetta feat. Sia', 126, 'Cm', 245],
+  ['Wake Me Up', 'Avicii', 124, 'Bm', 249],
+  ['Losing It', 'FISHER', 125, 'D', 248],
+  ['Abracadabra', 'Lady Gaga', 126, 'Fm', 223],
+  ['Rush', 'Troye Sivan', 126, 'Cm', 156],
 ];
 
-export const SAMPLE_CRATE: Track[] = rows.map(([title, artist, bpm, key, energy], i) => ({
+export const SAMPLE_CRATE: Track[] = rows.map(([title, artist, bpm, key, durationSec], i) => ({
   id: `sample-${i + 1}`,
   title,
   artist,
   bpm,
   key: parseKey(key) as NonNullable<ReturnType<typeof parseKey>>,
-  energy,
-  durationSec: 300 + ((i * 37) % 120),
+  durationSec,
 }));

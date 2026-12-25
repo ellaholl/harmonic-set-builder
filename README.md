@@ -2,7 +2,7 @@
 
 Load a DJ crate from rekordbox, Traktor or a spreadsheet, and get back a set order where every transition lands on a compatible key at a tempo you can beatmatch. It draws the set's path around the Camelot wheel, charts tempo and energy across the night, and labels each mix ("Up a fifth, +0.8% tempo").
 
-**[Try the live demo →](https://ellaholl.com/harmonic-set-builder/)** It opens with a sample crate of made-up tracks, so you don't need any files.
+**[Try the live demo →](https://ellaholl.com/harmonic-set-builder/)** It opens with a sample crate of 18 well-known pop and dance hits (Dua Lipa, Calvin Harris, Avicii, Lady Gaga and more), so you don't need any files.
 
 ![Harmonic Set Builder showing a planned set on the Camelot wheel and its tempo curve](docs/screenshot.png)
 
@@ -61,7 +61,7 @@ src/
   score.ts       transition scoring: key move, tempo, energy
   order.ts       set planning (greedy + 2-opt + move-one)
   importers.ts   rekordbox XML, Traktor NML, CSV import; CSV and M3U export
-  sample.ts      the demo crate (invented tracks)
+  sample.ts      the demo crate: 18 pop and dance hits, key and BPM checked against DJ databases
 web/src/         React UI: Camelot wheel, tempo chart, set list
 test/            Vitest tests and small example exports in test/fixtures
 ```

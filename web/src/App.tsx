@@ -62,7 +62,7 @@ function TransitionChip({ t }: { t: TransitionScore }) {
 
 export function App() {
   const [crate, setCrate] = useState<Track[]>(SAMPLE_CRATE);
-  const [source, setSource] = useState('Sample crate (made-up tracks)');
+  const [source, setSource] = useState('Sample crate: pop and dance hits');
   const [skipped, setSkipped] = useState<SkippedRow[]>([]);
   const [shape, setShape] = useState<TempoShape>('steady');
   const [notation, setNotation] = useState<Notation>('camelot');
@@ -165,7 +165,7 @@ export function App() {
             className="ghost"
             onClick={() => {
               setCrate(SAMPLE_CRATE);
-              setSource('Sample crate (made-up tracks)');
+              setSource('Sample crate: pop and dance hits');
               setSkipped([]);
               setStartId(undefined);
               setEndId(undefined);
